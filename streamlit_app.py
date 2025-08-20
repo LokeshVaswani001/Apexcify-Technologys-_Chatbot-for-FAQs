@@ -29,3 +29,4 @@ for role, msg in st.session_state.chat_history:
 
 if st.button("Clear Chat"):
     st.session_state.chat_history = []
+
