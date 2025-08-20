@@ -1,0 +1,206 @@
+[
+  {
+    "question": "What is Python?",
+    "answer": "Python is a high-level, interpreted programming language known for its simplicity and readability."
+  },
+  {
+    "question": "What is Java?",
+    "answer": "Java is a class-based, object-oriented programming language used for building platform-independent applications."
+  },
+  {
+    "question": "What is C language?",
+    "answer": "C is a general-purpose programming language developed in the early 1970s, widely used for system programming."
+  },
+  {
+    "question": "What is artificial intelligence?",
+    "answer": "Artificial intelligence (AI) is the simulation of human intelligence in machines that are programmed to think and learn."
+  },
+  {
+    "question": "What is machine learning?",
+    "answer": "Machine learning is a subset of AI that enables systems to learn from data and improve performance over time without being explicitly programmed."
+  },
+  {
+    "question": "What is deep learning?",
+    "answer": "Deep learning is a subset of machine learning that uses neural networks with many layers to model complex patterns in data."
+  },
+  {
+    "question": "What is a database?",
+    "answer": "A database is an organized collection of structured data stored electronically for easy access, management, and updating."
+  },
+  {
+    "question": "What is SQL?",
+    "answer": "SQL (Structured Query Language) is used to manage and query relational databases."
+  },
+  {
+    "question": "What is HTML?",
+    "answer": "HTML (HyperText Markup Language) is the standard markup language for creating web pages."
+  },
+  {
+    "question": "What is CSS?",
+    "answer": "CSS (Cascading Style Sheets) is used to style and design web pages."
+  },
+  {
+    "question": "What is JavaScript?",
+    "answer": "JavaScript is a programming language used to make web pages interactive and dynamic."
+  },
+  {
+    "question": "What is React?",
+    "answer": "React is a JavaScript library for building user interfaces, developed by Facebook."
+  },
+  {
+    "question": "What is Node.js?",
+    "answer": "Node.js is a runtime environment that allows JavaScript to be executed on the server side."
+  },
+  {
+    "question": "What is an API?",
+    "answer": "API (Application Programming Interface) is a set of rules that allows one software application to interact with another."
+  },
+  {
+    "question": "What is cloud computing?",
+    "answer": "Cloud computing delivers computing services like storage, processing, and networking over the internet."
+  },
+  {
+    "question": "What is cybersecurity?",
+    "answer": "Cybersecurity is the practice of protecting systems, networks, and programs from digital attacks."
+  },
+  {
+    "question": "What is big data?",
+    "answer": "Big data refers to extremely large datasets that can be analyzed to reveal patterns, trends, and insights."
+  },
+  {
+    "question": "What is IoT?",
+    "answer": "The Internet of Things (IoT) is a network of physical devices connected to the internet, enabling communication and data exchange."
+  },
+  {
+    "question": "What is blockchain?",
+    "answer": "Blockchain is a distributed ledger technology that provides secure and transparent record-keeping of transactions."
+  },
+  {
+    "question": "What is cryptocurrency?",
+    "answer": "Cryptocurrency is a digital currency secured by cryptography, with Bitcoin being the most well-known example."
+  },
+  {
+    "question": "What is operating system?",
+    "answer": "An operating system (OS) is system software that manages hardware, software resources, and provides services for computer programs."
+  },
+  {
+    "question": "What is Linux?",
+    "answer": "Linux is an open-source Unix-like operating system kernel widely used in servers, desktops, and embedded systems."
+  },
+  {
+    "question": "What is Windows?",
+    "answer": "Windows is a proprietary operating system developed by Microsoft."
+  },
+  {
+    "question": "What is networking?",
+    "answer": "Networking is the practice of connecting computers and devices to share resources and information."
+  },
+  {
+    "question": "What is HTTP?",
+    "answer": "HTTP (HyperText Transfer Protocol) is the foundation of data communication on the web."
+  },
+  {
+    "question": "What is HTTPS?",
+    "answer": "HTTPS (HyperText Transfer Protocol Secure) is the secure version of HTTP that encrypts communication between client and server."
+  },
+  {
+    "question": "What is DNS?",
+    "answer": "DNS (Domain Name System) translates human-readable domain names into IP addresses."
+  },
+  {
+    "question": "What is IP address?",
+    "answer": "An IP address is a unique numerical label assigned to each device connected to a computer network."
+  },
+  {
+    "question": "What is frontend development?",
+    "answer": "Frontend development focuses on the user interface and experience of web applications."
+  },
+  {
+    "question": "What is backend development?",
+    "answer": "Backend development deals with server-side logic, databases, and application architecture."
+  },
+  {
+    "question": "What is full stack development?",
+    "answer": "Full stack development refers to the ability to work on both frontend and backend parts of a web application."
+  },
+  {
+    "question": "What is Git?",
+    "answer": "Git is a distributed version control system for tracking changes in source code."
+  },
+  {
+    "question": "What is GitHub?",
+    "answer": "GitHub is a cloud-based platform for hosting and collaborating on Git repositories."
+  },
+  {
+    "question": "What is Docker?",
+    "answer": "Docker is a platform for developing, shipping, and running applications inside containers."
+  },
+  {
+    "question": "What is Kubernetes?",
+    "answer": "Kubernetes is an open-source system for automating deployment, scaling, and management of containerized applications."
+  },
+  {
+    "question": "What is AI chatbot?",
+    "answer": "An AI chatbot is a software application that uses artificial intelligence to simulate human-like conversations."
+  },
+  {
+    "question": "What is data science?",
+    "answer": "Data science is a multidisciplinary field that uses statistical methods, algorithms, and machine learning to extract insights from data."
+  },
+  {
+    "question": "What is data analytics?",
+    "answer": "Data analytics is the process of analyzing datasets to make conclusions and support decision-making."
+  },
+  {
+    "question": "What is software engineering?",
+    "answer": "Software engineering is the systematic application of engineering principles to design, develop, test, and maintain software."
+  },
+  {
+    "question": "What is DevOps?",
+    "answer": "DevOps is a set of practices that combines software development and IT operations to shorten development cycles."
+  },
+  {
+    "question": "What is agile methodology?",
+    "answer": "Agile methodology is an iterative approach to software development that emphasizes flexibility, collaboration, and customer feedback."
+  },
+  {
+    "question": "What is Scrum?",
+    "answer": "Scrum is an agile framework for managing software development using short iterations called sprints."
+  },
+  {
+    "question": "What is API testing?",
+    "answer": "API testing involves testing APIs directly to ensure they meet functionality, reliability, and security requirements."
+  },
+  {
+    "question": "What is unit testing?",
+    "answer": "Unit testing is a type of software testing where individual units of code are tested in isolation."
+  },
+  {
+    "question": "What is integration testing?",
+    "answer": "Integration testing ensures that different modules or services work together as expected."
+  },
+  {
+    "question": "What is system testing?",
+    "answer": "System testing validates the complete and integrated software system against requirements."
+  },
+  {
+    "question": "What is cloud storage?",
+    "answer": "Cloud storage allows users to store data online and access it from anywhere via the internet."
+  },
+  {
+    "question": "What is SaaS?",
+    "answer": "Software as a Service (SaaS) is a cloud-based service where software is delivered over the internet."
+  },
+  {
+    "question": "What is PaaS?",
+    "answer": "Platform as a Service (PaaS) provides a platform allowing customers to develop, run, and manage applications without dealing with infrastructure."
+  },
+  {
+    "question": "What is IaaS?",
+    "answer": "Infrastructure as a Service (IaaS) provides virtualized computing resources over the internet."
+  },
+  {
+    "question": "What is AI vs ML?",
+    "answer": "AI is a broader concept of machines simulating human intelligence, while ML is a subset that focuses on training algorithms with data."
+  }
+]
